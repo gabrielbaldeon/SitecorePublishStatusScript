@@ -1,0 +1,2 @@
+# SitecorePublishStatusScript
+Sitecore powershell scripts
